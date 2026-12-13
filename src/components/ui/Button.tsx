@@ -1,96 +1,77 @@
-import React, { useRef } from 'react'
+import React from 'react'
 import { Link } from 'react-router-dom'
 import { cn } from '@/utils/cn'
-import { motion } from 'framer-motion'
-import { useMagneticHover } from '@/hooks/useMagneticHover'
 
-interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: 'primary' | 'secondary' | 'outline' | 'ghost'
-  size?: 'sm' | 'md' | 'lg'
-  to?: string
+type Variant = 'primary' | 'ink' | 'outline' | 'outline-light' | 'ghost'
+type Size = 'sm' | 'md' | 'lg'
+
+interface CommonProps {
+  variant?: Variant
+  size?: Size
   className?: string
   children: React.ReactNode
 }
 
-const shineOverlay = (
-  <span
-    aria-hidden
-    className="pointer-events-none absolute inset-0 h-full w-1/2 -left-1/2 animate-shine"
-    style={{
-      background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent)',
-    }}
-  />
-)
+type ButtonProps = CommonProps &
+  (
+    | ({ to: string; href?: never } & Omit<React.AnchorHTMLAttributes<HTMLAnchorElement>, 'href'>)
+    | ({ href: string; to?: never } & React.AnchorHTMLAttributes<HTMLAnchorElement>)
+    | ({ to?: never; href?: never } & React.ButtonHTMLAttributes<HTMLButtonElement>)
+  )
 
-export const Button = React.memo(React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant = 'primary', size = 'md', to, children, ...props }, ref) => {
-    const wrapRef = useRef<HTMLDivElement>(null)
-    const linkRef = useRef<HTMLAnchorElement>(null)
-    const btnRef = useRef<HTMLButtonElement>(null)
-    const isPrimary = variant === 'primary'
-    useMagneticHover(wrapRef, to ? linkRef : btnRef)
+const variants: Record<Variant, string> = {
+  primary: 'bg-gold text-ink hover:bg-gold-400 shadow-sm',
+  ink: 'bg-ink text-white hover:bg-ink-800 shadow-sm',
+  outline: 'border border-ink/20 bg-white text-ink hover:border-ink/40 hover:bg-stone-50',
+  'outline-light': 'border border-white/25 text-white hover:border-white/50 hover:bg-white/5',
+  ghost: 'text-ink hover:bg-stone-100',
+}
 
-    const variants = {
-      primary: cn(
-        'bg-primary text-primary-foreground hover:brightness-110 shadow-lg shadow-primary/20',
-        'hover:shadow-[0_0_20px_hsl(var(--primary)_/_0.2)]'
-      ),
-      secondary: 'bg-secondary text-secondary-foreground hover:bg-secondary/80',
-      outline: 'border border-input bg-transparent hover:bg-accent hover:text-accent-foreground',
-      ghost: 'hover:bg-accent hover:text-accent-foreground',
-    }
+const sizes: Record<Size, string> = {
+  sm: 'h-9 px-4 text-sm',
+  md: 'h-11 px-5 text-[15px]',
+  lg: 'h-12 px-6 text-base',
+}
 
-    const sizes = {
-      sm: 'h-9 px-3 text-xs',
-      md: 'h-11 px-6 text-sm',
-      lg: 'h-14 px-8 text-base',
-    }
+export function buttonClasses(variant: Variant = 'primary', size: Size = 'md', className?: string) {
+  return cn(
+    'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg font-semibold transition-colors duration-200',
+    'disabled:pointer-events-none disabled:opacity-60',
+    variants[variant],
+    sizes[size],
+    className
+  )
+}
 
-    const base = cn(
-      'inline-flex items-center justify-center rounded-full font-medium transition-all duration-300',
-      'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-      'disabled:pointer-events-none disabled:opacity-50 active:scale-95',
-      variants[variant],
-      sizes[size],
-      className
-    )
+/** Props left over once the Button-only ones are removed, for the DOM element */
+function domProps(props: Record<string, unknown>) {
+  const rest = { ...props }
+  for (const key of ['variant', 'size', 'className', 'children', 'to', 'href']) delete rest[key]
+  return rest
+}
 
-    const withEffects = cn(base, isPrimary && 'relative overflow-hidden')
+export function Button(props: ButtonProps) {
+  const { variant = 'primary', size = 'md', className, children } = props
+  const classes = buttonClasses(variant, size, className)
+  const rest = domProps(props as unknown as Record<string, unknown>)
 
-    if (to) {
-      return (
-        <div ref={wrapRef} className="inline-flex">
-          <Link
-            ref={linkRef}
-            to={to}
-            className={withEffects}
-          >
-            {isPrimary && shineOverlay}
-            <span className={cn(isPrimary && 'relative z-10')}>{children}</span>
-          </Link>
-        </div>
-      )
-    }
-
+  if ('to' in props && props.to) {
     return (
-      <div ref={wrapRef} className="inline-flex">
-        <motion.button
-          ref={(el) => {
-            (btnRef as React.MutableRefObject<HTMLButtonElement | null>).current = el
-            if (typeof ref === 'function') ref(el)
-            else if (ref) ref.current = el
-          }}
-          className={withEffects}
-          whileHover={{ scale: 1.02 }}
-          whileTap={{ scale: 0.98 }}
-          {...(props as any)}
-        >
-          {isPrimary && shineOverlay}
-          <span className={cn(isPrimary && 'relative z-10')}>{children}</span>
-        </motion.button>
-      </div>
+      <Link to={props.to} className={classes} {...rest}>
+        {children}
+      </Link>
     )
   }
-))
-
-Button.displayName = 'Button'
+  if ('href' in props && props.href) {
+    return (
+      <a href={props.href} className={classes} {...rest}>
+        {children}
+      </a>
+    )
+  }
+  return (
+    <button type="button" className={classes} {...rest}>
+      {children}
+    </button>
+  )
+}
