@@ -17,7 +17,7 @@ export function Cookies() {
       <div>
         <h2>1. Introduction</h2>
         <p>
-          Cookies are small text files that are placed on your device when you visit a website. They are widely used to make websites work more efficiently, to improve the user experience, and to provide information to site owners. This policy explains what cookies we use on the ProfitWise Accountants website and how you can manage your preferences.
+          Cookies are small text files that are placed on your device when you visit a website. They are widely used to make websites work more efficiently, to improve the user experience and to provide information to site owners. This policy explains what cookies we use on the ProfitWise Accountants website and how you can manage your preferences.
         </p>
       </div>
 
@@ -37,7 +37,7 @@ export function Cookies() {
       <div>
         <h2>3. How we use cookies</h2>
         <p>
-          We use cookies to run our website, improve your experience, and understand how the site is used. We do not sell your data. Cookie data is used only in line with this policy and our Privacy Policy.
+          We use cookies to run our website, improve your experience and understand how the site is used. We do not sell your data. Cookie data is used only in line with this policy and our Privacy Policy.
         </p>
       </div>
 

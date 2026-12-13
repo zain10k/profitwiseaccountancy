@@ -27,7 +27,7 @@ const process: ServiceProcess[] = [
     number: '04',
     title: 'Resolution & Follow-up',
     description:
-      'We work to minimize penalties, negotiate settlements where appropriate, and implement processes to prevent future issues.',
+      'We work to minimize penalties, negotiate settlements where appropriate and implement processes to prevent future issues.',
   },
 ]
 
@@ -40,10 +40,10 @@ export function VatInvestigation() {
       overviewTitle="Navigate HMRC Investigations with Confidence"
       overviewParagraphs={[
         'Receiving a VAT investigation notice from HMRC can be stressful and overwhelming. Our specialized VAT investigation team has extensive experience representing businesses during HMRC inquiries, helping you navigate the process smoothly while protecting your interests.',
-        'We understand HMRC procedures and what inspectors look for. Our proactive approach involves thorough preparation, professional representation, and strategic negotiation to achieve the best possible outcome. We handle all correspondence, prepare responses, and attend meetings on your behalf.',
-        'Whether it\'s a routine inspection or a more serious investigation, early expert involvement makes a significant difference. We work to minimize penalties, resolve disputes efficiently, and implement robust VAT procedures to prevent future issues. With ProfitWise, you\'re never alone when facing HMRC.',
+        'We understand HMRC procedures and what inspectors look for. Our proactive approach involves thorough preparation, professional representation and strategic negotiation to achieve the best possible outcome. We handle all correspondence, prepare responses and attend meetings on your behalf.',
+        'Whether it\'s a routine inspection or a more serious investigation, early expert involvement makes a significant difference. We work to minimize penalties, resolve disputes efficiently and implement robust VAT procedures to prevent future issues. With ProfitWise, you\'re never alone when facing HMRC.',
       ]}
-      targetAudience="VAT-registered businesses facing HMRC investigations, inspections, or disputes, or those wanting to ensure robust VAT compliance."
+      targetAudience="VAT-registered businesses facing HMRC investigations, inspections or disputes, or those wanting to ensure robust VAT compliance."
       includedItems={[
         'HMRC Investigation Representation',
         'VAT Dispute Resolution',

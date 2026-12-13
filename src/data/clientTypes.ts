@@ -34,7 +34,7 @@ export const clientTypes: ClientType[] = [
     title: 'Contractors',
     icon: Hammer,
     description:
-      'We aid contractors by ensuring accurate financial planning, helping manage tax obligations, and producing precise cost estimations for improved profitability.',
+      'We aid contractors by ensuring accurate financial planning, helping manage tax obligations and producing precise cost estimations for improved profitability.',
   },
   {
     id: 'landlords',

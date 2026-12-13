@@ -117,7 +117,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: Shield,
       title: 'Full Compliance',
       description:
-        'Stay compliant with PAYE, NI, pension auto-enrolment, and all employment regulations.',
+        'Stay compliant with PAYE, NI, pension auto-enrolment and all employment regulations.',
     },
     {
       icon: Users,
@@ -155,7 +155,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: PiggyBank,
       title: 'Improve Profitability',
       description:
-        'Identify cost savings, optimize pricing, and improve margins through detailed financial analysis.',
+        'Identify cost savings, optimize pricing and improve margins through detailed financial analysis.',
     },
   ],
   advisory: [
@@ -247,7 +247,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: TrendingDown,
       title: 'Tax Efficiency',
       description:
-        'Minimize inheritance tax through strategic planning, trusts, and legitimate tax reliefs.',
+        'Minimize inheritance tax through strategic planning, trusts and legitimate tax reliefs.',
     },
     {
       icon: Scale,
