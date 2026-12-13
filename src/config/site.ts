@@ -32,5 +32,6 @@ export const site = {
 
 export const fullAddress = `${site.address.line1}, ${site.address.line2}, ${site.address.town} ${site.address.postcode}`
 
-export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`
+/** Our Google Business profile: address, directions, hours and reviews */
+export const mapsLink = 'https://share.google/Lv5V0uV4kzyYrkU3G'
 export const mapsEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&z=15&output=embed`

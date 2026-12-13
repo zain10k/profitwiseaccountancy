@@ -2,7 +2,10 @@ import { useEffect } from 'react'
 
 const SCRIPT_SRC = 'https://elfsightcdn.com/platform.js'
 
-/** Live Google reviews (Elfsight). The script loads only on pages that show reviews. */
+/**
+ * Live Google reviews from our Barking Google Business listing (Elfsight widget
+ * "Untitled Google Reviews", free plan: 200 views a month). The script loads only on pages that show reviews.
+ */
 export function ReviewsWidget() {
   useEffect(() => {
     if (!document.querySelector(`script[src="${SCRIPT_SRC}"]`)) {
@@ -13,5 +16,5 @@ export function ReviewsWidget() {
     }
   }, [])
 
-  return <div className="elfsight-app-45df810a-1bcc-4a55-b35a-24a88fd717d7 min-h-[200px]" data-elfsight-app-lazy />
+  return <div className="elfsight-app-9236f3d5-6437-4d97-9f7f-ff9575e241ac min-h-[200px]" data-elfsight-app-lazy />
 }

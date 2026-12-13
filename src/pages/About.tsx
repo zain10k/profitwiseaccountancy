@@ -107,7 +107,7 @@ export function About() {
                   in person across East London and Essex, and online across the UK.
                 </p>
                 <a href={mapsLink} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm font-semibold text-gold-600 hover:text-ink">
-                  Get directions
+                  Find us on Google
                 </a>
               </div>
             </div>

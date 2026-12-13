@@ -309,7 +309,7 @@ export function Home() {
                   Contact us
                 </Button>
                 <Button href={mapsLink} target="_blank" rel="noopener noreferrer" variant="outline" size="sm">
-                  Get directions
+                  Find us on Google
                 </Button>
               </div>
             </div>
