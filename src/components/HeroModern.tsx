@@ -39,7 +39,7 @@ export function HeroModern() {
             Accounts, tax and payroll, <span className="text-gold-600">handled properly.</span>
           </h1>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-slate-600">
-            Fixed monthly fees, a named accountant who knows your business, and every HMRC and Companies House
+            Fixed monthly fees, a named accountant who knows your business and every HMRC and Companies House
             deadline taken care of.
           </p>
 

@@ -27,7 +27,7 @@ function FooterCta() {
         <div>
           <h2 className="text-2xl font-semibold text-white sm:text-3xl">Talk to a qualified accountant</h2>
           <p className="mt-2 max-w-xl text-slate-300">
-            Free initial consultation, fixed fees agreed up front, and a reply {site.responseTime}.
+            Free initial consultation, fixed fees agreed up front and a reply {site.responseTime}.
           </p>
         </div>
         <div className="flex flex-wrap gap-3">

@@ -21,7 +21,7 @@ const process: ServiceProcess[] = [
     number: '03',
     title: 'Review & Approval',
     description:
-      'We review the return with you, explain the calculations, and obtain your approval before submission.',
+      'We review the return with you, explain the calculations and obtain your approval before submission.',
   },
   {
     number: '04',
@@ -39,11 +39,11 @@ export function SelfAssessment() {
       subtitle="Expert personal tax return preparation that maximizes deductions and meets all HMRC deadlines"
       overviewTitle="Self Assessment Made Simple"
       overviewParagraphs={[
-        'Filing your Self Assessment tax return can be confusing and time-consuming. One mistake can lead to penalties, underpayments, or overpayments. Our Self Assessment service takes the stress out of personal tax returns, ensuring accuracy, maximizing your deductions, and filing well before HMRC deadlines.',
-        'We work with sole traders, company directors, landlords, partners, and individuals with complex income sources. Our tax experts understand the nuances of personal taxation and ensure you claim every allowable expense - from working from home allowances to professional subscriptions and travel costs.',
-        'Beyond just filling out forms, we provide strategic tax advice. We help you understand your tax position, plan for future payments on account, and structure your affairs more tax-efficiently. With ProfitWise handling your Self Assessment, you can be confident your return is accurate, compliant, and optimized.',
+        'Filing your Self Assessment tax return can be confusing and time-consuming. One mistake can lead to penalties, underpayments or overpayments. Our Self Assessment service takes the stress out of personal tax returns, ensuring accuracy, maximizing your deductions and filing well before HMRC deadlines.',
+        'We work with sole traders, company directors, landlords, partners and individuals with complex income sources. Our tax experts understand the nuances of personal taxation and ensure you claim every allowable expense - from working from home allowances to professional subscriptions and travel costs.',
+        'Beyond just filling out forms, we provide strategic tax advice. We help you understand your tax position, plan for future payments on account and structure your affairs more tax-efficiently. With ProfitWise handling your Self Assessment, you can be confident your return is accurate, compliant and optimized.',
       ]}
-      targetAudience="Sole traders, company directors, landlords, partners, contractors, and anyone required to complete a Self Assessment tax return."
+      targetAudience="Sole traders, company directors, landlords, partners, contractors and anyone required to complete a Self Assessment tax return."
       includedItems={[
         'Individual Tax Return Preparation',
         'Sole Trader Returns',

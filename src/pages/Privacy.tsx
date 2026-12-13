@@ -26,38 +26,38 @@ export function Privacy() {
       <div>
         <h2>3. How we use your data</h2>
         <p>
-          We use your data to provide accounting, tax, and related services; to communicate with you; to comply with legal and regulatory obligations (including HMRC); and to improve our website and services. We do not sell your personal data.
+          We use your data to provide accounting, tax and related services; to communicate with you; to comply with legal and regulatory obligations (including HMRC); and to improve our website and services. We do not sell your personal data.
         </p>
       </div>
 
       <div>
         <h2>4. Legal basis</h2>
         <p>
-          We process your data where necessary for the performance of a contract with you, to comply with legal obligations, for our legitimate interests (e.g. running our practice and improving our services), or with your consent where required.
+          We process your data where necessary for the performance of a contract with you, to comply with legal obligations, for our legitimate interests (e.g. running our practice and improving our services) or with your consent where required.
         </p>
       </div>
 
       <div>
         <h2>5. Retention</h2>
         <p>
-          We retain your data for as long as necessary to provide our services and to meet legal, regulatory, and professional requirements (typically at least seven years for tax and accounting records).
+          We retain your data for as long as necessary to provide our services and to meet legal, regulatory and professional requirements (typically at least seven years for tax and accounting records).
         </p>
       </div>
 
       <div>
         <h2>6. Your rights</h2>
         <p>
-          Under UK GDPR you have the right to access, rectify, erase, restrict processing, object, and data portability in certain circumstances. You also have the right to complain to the ICO. To exercise your rights or ask questions, contact us at info@profitwiseaccountants.com.
+          Under UK GDPR you have the right to access, rectify, erase, restrict processing, object and data portability in certain circumstances. You also have the right to complain to the ICO. To exercise your rights or ask questions, contact us at info@profitwiseaccountants.com.
         </p>
       </div>
 
       <div>
         <h2>7. Cookies and our website</h2>
         <p>
-          Our website may use cookies and similar technologies for essential operation, analytics, and improving your experience. You can manage cookie preferences in your browser settings.
+          Our website may use cookies and similar technologies for essential operation, analytics and improving your experience. You can manage cookie preferences in your browser settings.
         </p>
         <p>
-          When you send an enquiry, quote request or consultation request through our website, the details you enter are delivered to our inbox by our form provider, Formspree. Our contact page shows a map from Google Maps, and our home page shows reviews from our Google Business profile through Elfsight, and our home and contact pages show a Trustpilot review widget. These services may receive technical data such as your IP address when they load.
+          When you send an enquiry, quote request or consultation request through our website, the details you enter are delivered to our inbox by our form provider, Formspree. Our contact page shows a map from Google Maps. Our home page shows reviews from our Google Business profile through Elfsight, and our home and contact pages show a Trustpilot review widget. These services may receive technical data such as your IP address when they load.
         </p>
       </div>
 
