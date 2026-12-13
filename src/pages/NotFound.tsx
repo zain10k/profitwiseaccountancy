@@ -1,43 +1,47 @@
-import { Home, ArrowLeft } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { ArrowRight } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { Button } from '@/components/ui/Button'
-import { motion } from 'framer-motion'
+import { site } from '@/config/site'
+import { usePageMeta } from '@/hooks/usePageMeta'
+
+const popular = [
+  { to: '/services', label: 'Our services' },
+  { to: '/pricing', label: 'Pricing and quotes' },
+  { to: '/tools', label: 'Tax calculators' },
+  { to: '/contact', label: 'Contact us' },
+]
 
 export function NotFound() {
+  usePageMeta('Page not found')
   return (
-    <div className="min-h-screen flex items-center justify-center py-24 sm:py-32 bg-slate-50 relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
-      <Container className="relative z-10 text-center">
-        <motion.div
-          className="max-w-2xl mx-auto"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ type: 'spring', stiffness: 80, damping: 20 }}
-        >
-          <h1 className="text-9xl font-extrabold text-primary mb-4">404</h1>
-          <h2 className="text-4xl font-bold text-slate-900 mb-4">Page Not Found</h2>
-          <div className="w-24 h-1 bg-primary mx-auto mb-6" />
-          <p className="text-xl text-slate-600 mb-10 leading-relaxed">
-            Sorry, we couldn't find the page you're looking for. The page might have been moved, deleted, or doesn't exist.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button to="/" variant="primary" size="lg" className="inline-flex items-center gap-2">
-              <Home className="h-5 w-5" />
-              Go Home
-            </Button>
-            <Button
-              variant="outline"
-              size="lg"
-              className="inline-flex items-center gap-2 border-2 border-primary text-primary hover:bg-primary/10"
-              onClick={() => window.history.back()}
-            >
-              <ArrowLeft className="h-5 w-5" />
-              Go Back
-            </Button>
-          </div>
-        </motion.div>
+    <section className="py-24 sm:py-32">
+      <Container className="max-w-2xl text-center">
+        <p className="font-serif text-7xl font-semibold text-gold">404</p>
+        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">We couldn't find that page</h1>
+        <p className="mt-4 text-lg text-slate-600">
+          It may have moved or no longer exists. Try one of these instead, or call us on{' '}
+          <a href={site.phoneHref} className="font-semibold text-ink underline underline-offset-2">
+            {site.phone}
+          </a>
+          .
+        </p>
+        <ul className="mx-auto mt-8 grid max-w-md gap-2 text-left">
+          {popular.map((p) => (
+            <li key={p.to}>
+              <Link
+                to={p.to}
+                className="flex items-center justify-between rounded-lg border border-stone-200 bg-white px-4 py-3 font-medium text-ink hover:border-gold/50"
+              >
+                {p.label} <ArrowRight className="h-4 w-4 text-gold-600" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Button to="/" className="mt-8">
+          Back to the home page
+        </Button>
       </Container>
-    </div>
+    </section>
   )
 }

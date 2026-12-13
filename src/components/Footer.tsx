@@ -1,112 +1,170 @@
-import { useCallback } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Mail, MapPin, Phone, Linkedin } from 'lucide-react'
+import { ArrowRight, Clock, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
+import { Button } from '@/components/ui/Button'
+import { site, mapsLink } from '@/config/site'
+import { allServices } from '@/data/services'
 
-export function Footer() {
-  const location = useLocation()
+const companyLinks = [
+  { to: '/about', label: 'About us' },
+  { to: '/pricing', label: 'Pricing' },
+  { to: '/partners', label: 'Software & partners' },
+  { to: '/contact', label: 'Contact us' },
+  { to: '/contact?type=consultation', label: 'Book a consultation' },
+]
 
-  const handleLinkClick = useCallback((path: string) => {
-    const basePath = path.split('#')[0]
-    if (location.pathname === basePath && !path.includes('#')) {
-      window.scrollTo({ top: 0, left: 0, behavior: 'smooth' })
-    }
-  }, [location.pathname])
+const resourceLinks = [
+  { to: '/tools', label: 'Tax calculators' },
+  { to: '/tools#deadlines', label: 'Tax deadlines' },
+  { to: '/insights', label: 'Insights' },
+  { to: '/faq', label: 'FAQs' },
+]
 
+function FooterCta() {
   return (
-    <footer className="bg-slate-900 text-slate-400 border-t border-slate-900 font-light">
-      <Container className="py-16">
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4 text-center md:text-left">
-          
-          {/* Company Info */}
-          <div className="space-y-6 flex flex-col items-center md:items-start">
-            <Link 
-              to="/" 
-              onClick={() => {
-                if (location.pathname === '/') {
-                  window.scrollTo({ top: 0, left: 0, behavior: 'smooth' })
-                }
-              }}
-              className="block"
-            >
-              <img 
-                src="/Logo.svg" 
-                alt="ProfitWise Accountants" 
-                className="h-16 w-auto opacity-90 hover:opacity-100 transition-opacity"
-                loading="eager"
-              />
-            </Link>
-            <p className="text-sm leading-relaxed max-w-xs">
-              Professional accountancy and tax services dedicated to helping small and medium businesses grow and succeed.
-            </p>
-          </div>
-
-          {/* Quick Links */}
-          <div className="flex flex-col items-center md:items-start">
-            <h3 className="mb-6 text-sm font-semibold text-white uppercase tracking-wider">Quick Links</h3>
-            <ul className="space-y-3 text-sm">
-              <li><Link to="/" onClick={() => handleLinkClick('/')} className="hover:text-primary transition-colors">Home</Link></li>
-              <li><Link to="/about" onClick={() => handleLinkClick('/about')} className="hover:text-primary transition-colors">About Us</Link></li>
-              <li><Link to="/services" onClick={() => handleLinkClick('/services')} className="hover:text-primary transition-colors">Services</Link></li>
-              <li><Link to="/partners" onClick={() => handleLinkClick('/partners')} className="hover:text-primary transition-colors">Partners</Link></li>
-              <li><Link to="/contact" onClick={() => handleLinkClick('/contact')} className="hover:text-primary transition-colors">Get a Quote</Link></li>
-              <li><Link to="/faq" onClick={() => handleLinkClick('/faq')} className="hover:text-primary transition-colors">FAQs</Link></li>
-            </ul>
-          </div>
-
-          {/* Services */}
-          <div className="flex flex-col items-center md:items-start">
-            <h3 className="mb-6 text-sm font-semibold text-white uppercase tracking-wider">Services</h3>
-            <ul className="space-y-3 text-sm">
-              <li><Link to="/services#tax" onClick={() => handleLinkClick('/services#tax')} className="hover:text-primary transition-colors">Tax Planning</Link></li>
-              <li><Link to="/services#bookkeeping" onClick={() => handleLinkClick('/services#bookkeeping')} className="hover:text-primary transition-colors">Bookkeeping</Link></li>
-              <li><Link to="/services#payroll" onClick={() => handleLinkClick('/services#payroll')} className="hover:text-primary transition-colors">Payroll & Pension</Link></li>
-              <li><Link to="/services#management" onClick={() => handleLinkClick('/services#management')} className="hover:text-primary transition-colors">Management Accounts</Link></li>
-              <li><Link to="/services#advisory" onClick={() => handleLinkClick('/services#advisory')} className="hover:text-primary transition-colors">Business Advisory</Link></li>
-              <li><Link to="/services#formation" onClick={() => handleLinkClick('/services#formation')} className="hover:text-primary transition-colors">Company Formation</Link></li>
-            </ul>
-          </div>
-
-          {/* Contact Info */}
-          <div className="flex flex-col items-center md:items-start">
-            <h3 className="mb-6 text-sm font-semibold text-white uppercase tracking-wider">Contact</h3>
-            <ul className="space-y-4 text-sm flex flex-col items-center md:items-start">
-              <li className="flex items-start gap-3 justify-center md:justify-start">
-                <MapPin className="h-5 w-5 shrink-0 text-primary" />
-                <span className="leading-relaxed text-center md:text-left">Unit 6A, Firtree House<br />4 Creek Road<br />Barking, IG11 0JH</span>
-              </li>
-              <li className="flex items-center gap-3 justify-center md:justify-start">
-                <Phone className="h-5 w-5 shrink-0 text-primary" />
-                <span>020 8507 1303</span>
-              </li>
-              <li className="flex items-center gap-3 justify-center md:justify-start">
-                <Mail className="h-5 w-5 shrink-0 text-primary" />
-                <a href="mailto:info@profitwiseaccountants.com" className="hover:text-white transition-colors">info@profitwiseaccountants.com</a>
-              </li>
-              <li className="flex items-center gap-3 justify-center md:justify-start">
-                <Linkedin className="h-5 w-5 shrink-0 text-primary" />
-                <a 
-                  href="https://www.linkedin.com/company/profitwiseaccountants/?viewAsMember=true" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="hover:text-white transition-colors"
-                >
-                  LinkedIn
-                </a>
-              </li>
-            </ul>
-          </div>
+    <section className="border-b border-white/10">
+      <Container className="flex flex-col items-start justify-between gap-6 py-12 md:flex-row md:items-center">
+        <div>
+          <h2 className="text-2xl font-semibold text-white sm:text-3xl">Talk to a qualified accountant</h2>
+          <p className="mt-2 max-w-xl text-slate-300">
+            Free initial consultation, fixed fees agreed up front, and a reply {site.responseTime}.
+          </p>
         </div>
-
-        <div className="mt-16 border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-4 text-xs text-slate-500 text-center sm:text-left">
-          <p>&copy; {new Date().getFullYear()} ProfitWise Accountants. All rights reserved.</p>
-          <nav className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1" aria-label="Legal">
-            <Link to="/privacy" onClick={() => handleLinkClick('/privacy')} className="hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link to="/terms" onClick={() => handleLinkClick('/terms')} className="hover:text-primary transition-colors">Terms & Conditions</Link>
-            <Link to="/cookies" onClick={() => handleLinkClick('/cookies')} className="hover:text-primary transition-colors">Cookie Policy</Link>
-          </nav>
+        <div className="flex flex-wrap gap-3">
+          <Button to="/pricing#quote" size="lg">
+            Get a quote <ArrowRight className="h-4 w-4" />
+          </Button>
+          <Button href={site.phoneHref} variant="outline-light" size="lg">
+            <Phone className="h-4 w-4" /> {site.phone}
+          </Button>
         </div>
       </Container>
+    </section>
+  )
+}
+
+export function Footer() {
+  const { pathname } = useLocation()
+  const showCta = pathname !== '/contact'
+
+  return (
+    <footer className="bg-ink text-slate-400">
+      {showCta && <FooterCta />}
+      <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.9fr_0.9fr_0.8fr_1.6fr]">
+        <div className="space-y-5">
+          <Link to="/" aria-label={`${site.name} home`} className="inline-block">
+            <img src="/Logo.svg" alt={site.name} className="h-14 w-auto" width={176} height={56} loading="lazy" />
+          </Link>
+          <p className="max-w-xs text-sm leading-relaxed">
+            Accounts, tax, bookkeeping and payroll for small businesses, sole traders and landlords across London and
+            the UK.
+          </p>
+          <div className="flex items-center gap-3">
+            <img src="/ifa.png" alt="Institute of Financial Accountants" className="h-10 w-auto rounded bg-white p-1" loading="lazy" />
+            <p className="text-xs leading-snug text-slate-400">{site.credentials}</p>
+          </div>
+        </div>
+
+        <FooterColumn title="Services">
+          {allServices.slice(0, 7).map((s) => (
+            <FooterLink key={s.id} to={`/services/${s.id}`}>
+              {s.menuTitle}
+            </FooterLink>
+          ))}
+        </FooterColumn>
+
+        <FooterColumn title="Company">
+          {companyLinks.map((l) => (
+            <FooterLink key={l.to} to={l.to}>
+              {l.label}
+            </FooterLink>
+          ))}
+        </FooterColumn>
+
+        <FooterColumn title="Resources">
+          {resourceLinks.map((l) => (
+            <FooterLink key={l.to} to={l.to}>
+              {l.label}
+            </FooterLink>
+          ))}
+        </FooterColumn>
+
+        <div>
+          <h2 className="mb-4 font-sans text-sm font-semibold uppercase tracking-wider text-white">Visit or call</h2>
+          <ul className="space-y-3.5 text-sm">
+            <li className="flex gap-3">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
+              <a href={mapsLink} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                {site.address.line1}
+                <br />
+                {site.address.line2}
+                <br />
+                {site.address.town} {site.address.postcode}
+              </a>
+            </li>
+            <li className="flex gap-3">
+              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
+              <a href={site.phoneHref} className="hover:text-white">
+                {site.phone}
+              </a>
+            </li>
+            <li className="flex gap-3">
+              <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
+              <a href={`mailto:${site.email}`} className="break-all hover:text-white">
+                {site.email}
+              </a>
+            </li>
+            <li className="flex gap-3">
+              <Clock className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
+              <span>{site.hoursShort}</span>
+            </li>
+            <li className="flex gap-3">
+              <Linkedin className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                Follow us on LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+      </Container>
+
+      <div className="border-t border-white/10">
+        <Container className="flex flex-col gap-3 py-6 text-xs text-slate-500 md:flex-row md:items-center md:justify-between">
+          <p>
+            &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
+          </p>
+          <nav className="flex flex-wrap gap-x-5 gap-y-1" aria-label="Legal">
+            <Link to="/privacy" className="hover:text-white">
+              Privacy policy
+            </Link>
+            <Link to="/terms" className="hover:text-white">
+              Terms &amp; conditions
+            </Link>
+            <Link to="/cookies" className="hover:text-white">
+              Cookie policy
+            </Link>
+          </nav>
+        </Container>
+      </div>
     </footer>
+  )
+}
+
+function FooterColumn({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <div>
+      <h2 className="mb-4 font-sans text-sm font-semibold uppercase tracking-wider text-white">{title}</h2>
+      <ul className="space-y-2.5 text-sm">{children}</ul>
+    </div>
+  )
+}
+
+function FooterLink({ to, children }: { to: string; children: React.ReactNode }) {
+  return (
+    <li>
+      <Link to={to} className="hover:text-white">
+        {children}
+      </Link>
+    </li>
   )
 }

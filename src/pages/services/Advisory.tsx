@@ -2,7 +2,7 @@ import { TrendingUp } from 'lucide-react'
 import { ServicePageTemplate, type ServiceProcess } from '@/components/ServicePageTemplate'
 import { serviceFaqs } from '@/data/serviceFaqs'
 import { serviceBenefits } from '@/data/serviceBenefits'
-import { getServiceImage } from '@/pages/Services'
+import { getServiceImage } from '@/data/services'
 
 const process: ServiceProcess[] = [
   {

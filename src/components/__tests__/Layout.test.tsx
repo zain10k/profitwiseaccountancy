@@ -4,7 +4,7 @@ import { BrowserRouter } from 'react-router-dom'
 import { Layout } from '../Layout'
 
 describe('Layout', () => {
-  it('renders navigation links', () => {
+  it('renders the header, navigation and footer around the page', () => {
     render(
       <BrowserRouter>
         <Layout>
@@ -18,19 +18,9 @@ describe('Layout', () => {
     expect(logos.length).toBeGreaterThan(0)
     expect(logos[0].closest('a')).toHaveAttribute('href', '/')
 
-    // Nav links can appear in both the header and the footer
     expect(screen.getAllByRole('link', { name: 'Home' }).length).toBeGreaterThan(0)
-    expect(screen.getAllByRole('link', { name: 'About' }).length).toBeGreaterThan(0)
+    expect(screen.getAllByRole('link', { name: 'Pricing' }).length).toBeGreaterThan(0)
+    expect(screen.getAllByRole('link', { name: /020 8507 1303/ }).length).toBeGreaterThan(0)
     expect(screen.getByText('Test Content')).toBeInTheDocument()
   })
 })
-
-
-
-
-
-
-
-
-
-
