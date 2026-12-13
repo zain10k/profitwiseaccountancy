@@ -13,12 +13,12 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Can you help with HMRC tax investigations?',
       answer:
-        'Yes, we provide comprehensive support during HMRC investigations. Our experienced team will handle all correspondence, prepare necessary documentation, and represent you throughout the process to achieve the best possible outcome.',
+        'Yes, we provide comprehensive support during HMRC investigations. Our experienced team will handle all correspondence, prepare necessary documentation and represent you throughout the process to achieve the best possible outcome.',
     },
     {
       question: 'How can you help me minimize my tax liability?',
       answer:
-        'We employ strategic tax planning throughout the year, not just at year-end. This includes optimizing salary/dividend mix, utilizing tax reliefs and allowances, timing income and expenses strategically, and structuring your business operations tax-efficiently.',
+        'We employ strategic tax planning throughout the year, not just at year-end. This includes optimizing salary/dividend mix, utilizing tax reliefs and allowances, timing income and expenses strategically and structuring your business operations tax-efficiently.',
     },
     {
       question: 'What is the difference between tax planning and tax preparation?',
@@ -28,19 +28,19 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Do you handle personal tax as well as business tax?',
       answer:
-        'Absolutely. We handle personal Self Assessment returns, Capital Gains Tax, Inheritance Tax planning, and all aspects of personal taxation alongside your business tax needs for a comprehensive service.',
+        'Absolutely. We handle personal Self Assessment returns, Capital Gains Tax, Inheritance Tax planning and all aspects of personal taxation alongside your business tax needs for a comprehensive service.',
     },
   ],
   bookkeeping: [
     {
       question: 'Why should I use cloud accounting software?',
       answer:
-        'Cloud accounting gives you real-time access to your financial data from anywhere, automates bank reconciliation, simplifies VAT returns, and allows us to work collaboratively with you. Systems like Xero and QuickBooks also integrate with your bank, saving hours of manual data entry.',
+        'Cloud accounting gives you real-time access to your financial data from anywhere, automates bank reconciliation, simplifies VAT returns and allows us to work collaboratively with you. Systems like Xero and QuickBooks also integrate with your bank, saving hours of manual data entry.',
     },
     {
       question: 'Do I need to do my own bookkeeping if I hire you?',
       answer:
-        'Not at all. We can handle everything from receipt capture to bank reconciliation. You simply focus on running your business while we ensure your books are accurate, up-to-date, and ready for reporting or tax filing at any time.',
+        'Not at all. We can handle everything from receipt capture to bank reconciliation. You simply focus on running your business while we ensure your books are accurate, up-to-date and ready for reporting or tax filing at any time.',
     },
     {
       question: 'How often will my books be updated?',
@@ -55,14 +55,14 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Can you help me switch from my current bookkeeping system?',
       answer:
-        'Yes, we handle the entire migration process. We\'ll export your historical data, set up your new cloud system properly, import your data, and train you on the new software. The transition is smooth and stress-free.',
+        'Yes, we handle the entire migration process. We\'ll export your historical data, set up your new cloud system properly, import your data and train you on the new software. The transition is smooth and stress-free.',
     },
   ],
   'vat-investigation': [
     {
       question: 'What triggers an HMRC VAT investigation?',
       answer:
-        'VAT investigations can be random or triggered by factors such as: late returns, errors in previous submissions, industry benchmarking discrepancies, or specific risk indicators. We help you minimize risk through accurate and timely VAT compliance.',
+        'VAT investigations can be random or triggered by factors such as: late returns, errors in previous submissions, industry benchmarking discrepancies or specific risk indicators. We help you minimize risk through accurate and timely VAT compliance.',
     },
     {
       question: 'How long does a VAT investigation typically last?',
@@ -72,12 +72,12 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'What happens if errors are found during the investigation?',
       answer:
-        'If errors are discovered, HMRC may assess additional VAT due plus interest and potentially penalties. We work to minimize penalties by demonstrating reasonable care, correcting errors promptly, and negotiating with HMRC on your behalf.',
+        'If errors are discovered, HMRC may assess additional VAT due plus interest and potentially penalties. We work to minimize penalties by demonstrating reasonable care, correcting errors promptly and negotiating with HMRC on your behalf.',
     },
     {
       question: 'Can penalties be reduced or waived?',
       answer:
-        'Yes, penalties can often be reduced through disclosure, cooperation, and demonstrating that errors were not deliberate. We have extensive experience negotiating penalty reductions and can often achieve significant mitigation.',
+        'Yes, penalties can often be reduced through disclosure, cooperation and demonstrating that errors were not deliberate. We have extensive experience negotiating penalty reductions and can often achieve significant mitigation.',
     },
     {
       question: 'Should I be worried if I receive a VAT inspection notice?',
@@ -89,17 +89,17 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'What is included in your payroll service?',
       answer:
-        'Our comprehensive payroll service includes: calculating PAYE, National Insurance, and pension contributions; producing payslips; RTI submissions to HMRC; year-end P60s; handling P45s for leavers; auto-enrolment pension compliance; and CIS returns for construction contractors.',
+        'Our comprehensive payroll service includes: calculating PAYE, National Insurance and pension contributions; producing payslips; RTI submissions to HMRC; year-end P60s; handling P45s for leavers; auto-enrolment pension compliance; and CIS returns for construction contractors.',
     },
     {
       question: 'When do I need to start pension auto-enrolment?',
       answer:
-        'You must enrol eligible employees into a workplace pension from your "duties start date" - typically when you hire your first employee. We handle the entire process: setting up your pension scheme, calculating contributions, and managing ongoing compliance.',
+        'You must enrol eligible employees into a workplace pension from your "duties start date" - typically when you hire your first employee. We handle the entire process: setting up your pension scheme, calculating contributions and managing ongoing compliance.',
     },
     {
       question: 'How often should I run payroll?',
       answer:
-        'Most businesses run payroll monthly, but we can accommodate weekly, fortnightly, or any custom schedule that suits your business. We\'ll advise on the most efficient approach based on your workforce and cash flow.',
+        'Most businesses run payroll monthly, but we can accommodate weekly, fortnightly or any custom schedule that suits your business. We\'ll advise on the most efficient approach based on your workforce and cash flow.',
     },
     {
       question: 'What happens if I miss a payroll deadline?',
@@ -109,7 +109,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Do you handle statutory payments like sick pay and maternity pay?',
       answer:
-        'Yes, we manage all statutory payments including SSP (Statutory Sick Pay), SMP (Statutory Maternity Pay), SPP (Statutory Paternity Pay), and other parental payments. We calculate amounts correctly and help you reclaim eligible amounts from HMRC.',
+        'Yes, we manage all statutory payments including SSP (Statutory Sick Pay), SMP (Statutory Maternity Pay), SPP (Statutory Paternity Pay) and other parental payments. We calculate amounts correctly and help you reclaim eligible amounts from HMRC.',
     },
   ],
   management: [
@@ -126,7 +126,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'What should I look for in my management accounts?',
       answer:
-        'Focus on key metrics like: gross profit margin, cash position, debtor days, creditor days, burn rate (for startups), and comparison to budget or prior periods. We provide commentary highlighting important trends and areas needing attention.',
+        'Focus on key metrics like: gross profit margin, cash position, debtor days, creditor days, burn rate (for startups) and comparison to budget or prior periods. We provide commentary highlighting important trends and areas needing attention.',
     },
     {
       question: 'Are management accounts expensive?',
@@ -143,7 +143,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'How is business advisory different from accounting?',
       answer:
-        'Traditional accounting looks backward - recording what has happened. Business advisory is forward-looking: helping you plan for growth, forecast cash flow, structure deals, and make strategic decisions. We act as your financial partner, not just your compliance accountant.',
+        'Traditional accounting looks backward - recording what has happened. Business advisory is forward-looking: helping you plan for growth, forecast cash flow, structure deals and make strategic decisions. We act as your financial partner, not just your compliance accountant.',
     },
     {
       question: 'Do I need to be a certain size to benefit from advisory services?',
@@ -153,12 +153,12 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Can you help with fundraising or investor relations?',
       answer:
-        'Yes. We assist with: preparing financial projections for investors, creating pitch deck financials, advising on valuation, structuring investment terms, and handling investor reporting requirements. We\'ve supported numerous successful fundraises.',
+        'Yes. We assist with: preparing financial projections for investors, creating pitch deck financials, advising on valuation, structuring investment terms and handling investor reporting requirements. We\'ve supported numerous successful fundraises.',
     },
     {
       question: 'What is a cash flow forecast and why do I need one?',
       answer:
-        'A cash flow forecast projects your future cash position week-by-week or month-by-month. It\'s essential for avoiding cash crunches, planning investment, negotiating with banks, and making informed decisions about hiring or expansion. Many business failures are due to cash flow issues, not lack of profitability.',
+        'A cash flow forecast projects your future cash position week-by-week or month-by-month. It\'s essential for avoiding cash crunches, planning investment, negotiating with banks and making informed decisions about hiring or expansion. Many business failures are due to cash flow issues, not lack of profitability.',
     },
     {
       question: 'How much does business advisory cost?',
@@ -175,7 +175,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'What do I need to provide to set up a company?',
       answer:
-        'We need: your proposed company name, director and shareholder details, registered office address (we can provide one), nature of business, and share structure. We guide you through each decision to ensure your company is structured optimally.',
+        'We need: your proposed company name, director and shareholder details, registered office address (we can provide one), nature of business and share structure. We guide you through each decision to ensure your company is structured optimally.',
     },
     {
       question: 'Should I operate as a sole trader or limited company?',
@@ -185,12 +185,12 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'What ongoing Companies House requirements are there?',
       answer:
-        'Limited companies must file: an annual Confirmation Statement (verifying company details), annual accounts, and notify Companies House of changes to directors, shareholders, or registered office. Our secretarial service ensures all filings are timely and accurate.',
+        'Limited companies must file: an annual Confirmation Statement (verifying company details), annual accounts and notify Companies House of changes to directors, shareholders or registered office. Our secretarial service ensures all filings are timely and accurate.',
     },
     {
       question: 'Can you provide a registered office address?',
       answer:
-        'Yes, we offer registered office services. This provides a professional business address, keeps your home address private from public records, and ensures official correspondence is received reliably. We forward all mail promptly.',
+        'Yes, we offer registered office services. This provides a professional business address, keeps your home address private from public records and ensures official correspondence is received reliably. We forward all mail promptly.',
     },
   ],
   'self-assessment': [
@@ -202,17 +202,17 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Who needs to complete a Self Assessment?',
       answer:
-        'You need to file if you\'re self-employed, a company director, have income over £100k, receive rental income, have significant investment income, or HMRC has sent you a notice. We\'ll assess whether you need to register.',
+        'You need to file if you\'re self-employed, a company director, have income over £100k, receive rental income, have significant investment income or HMRC has sent you a notice. We\'ll assess whether you need to register.',
     },
     {
       question: 'What records do I need to keep?',
       answer:
-        'Keep records of all income and allowable expenses for at least 5 years after the filing deadline. This includes invoices, bank statements, receipts, and mileage logs. Cloud accounting makes record-keeping much simpler.',
+        'Keep records of all income and allowable expenses for at least 5 years after the filing deadline. This includes invoices, bank statements, receipts and mileage logs. Cloud accounting makes record-keeping much simpler.',
     },
     {
       question: 'What expenses can I claim?',
       answer:
-        'You can claim expenses that are "wholly and exclusively" for business purposes: office costs, travel (excluding commuting), equipment, professional fees, marketing, and more. We ensure you claim everything you\'re entitled to while staying HMRC-compliant.',
+        'You can claim expenses that are "wholly and exclusively" for business purposes: office costs, travel (excluding commuting), equipment, professional fees, marketing and more. We ensure you claim everything you\'re entitled to while staying HMRC-compliant.',
     },
     {
       question: 'What are the penalties for late filing?',
@@ -224,27 +224,27 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Why do I need a will if I have a simple estate?',
       answer:
-        'Without a will, your estate is distributed according to intestacy rules, which may not reflect your wishes. A will ensures your assets go to your chosen beneficiaries, can minimize inheritance tax, and appoints guardians for young children. Everyone should have one.',
+        'Without a will, your estate is distributed according to intestacy rules, which may not reflect your wishes. A will ensures your assets go to your chosen beneficiaries, can minimize inheritance tax and appoints guardians for young children. Everyone should have one.',
     },
     {
       question: 'What is a trust and when should I consider one?',
       answer:
-        'A trust is a legal arrangement where assets are held by trustees for beneficiaries. Trusts can: protect assets, minimize inheritance tax, provide for vulnerable family members, or control when beneficiaries receive inheritance. We advise when trusts are beneficial.',
+        'A trust is a legal arrangement where assets are held by trustees for beneficiaries. Trusts can: protect assets, minimize inheritance tax, provide for vulnerable family members or control when beneficiaries receive inheritance. We advise when trusts are beneficial.',
     },
     {
       question: 'How long does the probate process take?',
       answer:
-        'Probate typically takes 6-12 months, depending on estate complexity. We handle: obtaining the grant of probate, collecting assets, paying debts and taxes, and distributing the estate. Our expertise often speeds up the process significantly.',
+        'Probate typically takes 6-12 months, depending on estate complexity. We handle: obtaining the grant of probate, collecting assets, paying debts and taxes and distributing the estate. Our expertise often speeds up the process significantly.',
     },
     {
       question: 'What is Inheritance Tax and how can it be reduced?',
       answer:
-        'Inheritance Tax is charged at 40% on estates over £325,000 (with additional allowances for main residence). We employ strategies to reduce IHT: gifting during lifetime, trusts, business relief, charitable donations, and life insurance. Early planning is crucial.',
+        'Inheritance Tax is charged at 40% on estates over £325,000 (with additional allowances for main residence). We employ strategies to reduce IHT: gifting during lifetime, trusts, business relief, charitable donations and life insurance. Early planning is crucial.',
     },
     {
       question: 'Do I need to update my will?',
       answer:
-        'Review your will every 3-5 years or after major life events: marriage, divorce, births, deaths, property purchases, or significant wealth changes. Outdated wills can cause problems. We offer will review services to ensure your will remains current.',
+        'Review your will every 3-5 years or after major life events: marriage, divorce, births, deaths, property purchases or significant wealth changes. Outdated wills can cause problems. We offer will review services to ensure your will remains current.',
     },
   ],
 }
