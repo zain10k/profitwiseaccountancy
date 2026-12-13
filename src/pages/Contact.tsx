@@ -69,7 +69,7 @@ export function Contact() {
                     rel="noopener noreferrer"
                     className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-gold-600 hover:text-ink"
                   >
-                    <Navigation className="h-3.5 w-3.5" aria-hidden /> Get directions
+                    <Navigation className="h-3.5 w-3.5" aria-hidden /> Find us on Google
                   </a>
                 </div>
               </div>
