@@ -83,6 +83,10 @@ export function HeroModern() {
         <Container className="relative z-10 pb-14">
           <img
             src="/title-photo.webp"
+            srcSet="/title-photo-960.webp 960w, /title-photo.webp 1920w"
+            sizes="100vw"
+            width={1920}
+            height={972}
             alt="Accounting workspace with financial reports"
             className="aspect-[16/10] w-full rounded-2xl object-cover shadow-lift"
             loading="eager"

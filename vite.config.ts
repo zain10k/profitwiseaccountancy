@@ -2,7 +2,8 @@ import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import fs from 'fs'
 import path from 'path'
-import { SITE_URL, fullTitle, pageMeta } from './src/config/pageMeta'
+import { SITE_URL, fullTitle, notFoundMeta, pageMeta } from './src/config/pageMeta'
+import { robotsTxt, sitemapXml } from './src/config/sitemap'
 
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 
@@ -12,6 +13,9 @@ const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;
  * After the build, write one HTML file per page (dist/pricing.html,
  * dist/services/tax.html, ...) with that page's title, description and URL.
  * Vercel serves them at /pricing etc. because vercel.json sets cleanUrls.
+ *
+ * Also writes 404.html (Vercel sends it, with a real 404 status, for any
+ * address that has no file), sitemap.xml and robots.txt.
  */
 function pageShareTags(): Plugin {
   let outDir = 'dist'
@@ -43,13 +47,43 @@ function pageShareTags(): Plugin {
         fs.mkdirSync(path.dirname(file), { recursive: true })
         fs.writeFileSync(file, html)
       }
+
+      // The React app still shows its own "page not found" screen; this file
+      // makes the status a real 404 and tells search engines to skip it.
+      const notFound = setAttr(
+        template.replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(fullTitle(notFoundMeta))}</title>`),
+        /(<meta name="description" content=")[^"]*(")/,
+        notFoundMeta.description,
+      )
+        .replace(/(<meta name="description"[^>]*>)/, '$1\n    <meta name="robots" content="noindex" />')
+        .replace(/\s*<link rel="canonical"[^>]*>/, '')
+        .replace(/\s*<meta property="og:url"[^>]*>/, '')
+      fs.writeFileSync(path.join(outDir, '404.html'), notFound)
+      fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemapXml())
+      fs.writeFileSync(path.join(outDir, 'robots.txt'), robotsTxt())
     },
   }
+}
+
+/**
+ * The headers vercel.json sends with every page, so that `npm run preview`
+ * behaves like the live site (a script the Content Security Policy would
+ * block fails locally too).
+ */
+function liveSiteHeaders(): Record<string, string> {
+  const config = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'vercel.json'), 'utf8')) as {
+    headers?: { source: string; headers: { key: string; value: string }[] }[]
+  }
+  const everyPage = config.headers?.find((h) => h.source === '/(.*)')
+  return Object.fromEntries((everyPage?.headers ?? []).map((h) => [h.key, h.value]))
 }
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), pageShareTags()],
+  preview: {
+    headers: liveSiteHeaders(),
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
