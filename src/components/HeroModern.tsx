@@ -8,8 +8,8 @@ import { site } from '@/config/site'
 const promises = ['Free initial consultation', 'Fixed fees agreed up front', 'Xero, QuickBooks and Sage']
 
 export function HeroModern() {
-  // Laptops and larger screens get the rising-bars animation; phones and
-  // tablets get the static photo, since the animation isn't tuned for them.
+  // Laptops and larger screens get the rising-bars animation. Phones and
+  // tablets get the text alone, since the animation isn't tuned for them.
   const showAnimation = useMediaQuery('(min-width: 1024px)')
   const open = useOfficeOpen()
 
@@ -22,7 +22,7 @@ export function HeroModern() {
               bottom right, with its left and top edges faded into the page
               (see .hero-video-fade). */}
           <video
-            src="/hero-bars-gold.mp4"
+            src="/hero-bars.mp4"
             className="hero-video-fade absolute max-w-none h-[100vh] w-[177.78vh] bottom-[-22vh] right-[calc(2vw-52vh)] min-[1800px]:h-[130vh] min-[1800px]:w-[231.11vh] min-[1800px]:bottom-[-30vh] min-[1800px]:right-[calc(-2vw-66vh)]"
             autoPlay
             muted
@@ -78,22 +78,6 @@ export function HeroModern() {
           </a>
         </div>
       </Container>
-
-      {!showAnimation && (
-        <Container className="relative z-10 pb-14">
-          <img
-            src="/title-photo.webp"
-            srcSet="/title-photo-960.webp 960w, /title-photo.webp 1920w"
-            sizes="100vw"
-            width={1920}
-            height={972}
-            alt="Accounting workspace with financial reports"
-            className="aspect-[16/10] w-full rounded-2xl object-cover shadow-lift"
-            loading="eager"
-            {...{ fetchpriority: 'high' }}
-          />
-        </Container>
-      )}
     </section>
   )
 }
