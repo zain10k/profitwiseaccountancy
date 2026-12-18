@@ -6,7 +6,6 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Button } from '@/components/ui/Button'
 import { allServices, serviceGroups } from '@/data/services'
 import { clientTypes } from '@/data/clientTypes'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const londonAreas: Record<string, string[]> = {
   'East London': ['Barking', 'Dagenham', 'Ilford', 'Romford', 'Stratford', 'Canary Wharf'],
@@ -17,11 +16,6 @@ const londonAreas: Record<string, string[]> = {
 }
 
 export function Services() {
-  usePageMeta(
-    'Accountancy Services',
-    'Accounts, tax returns, bookkeeping, VAT, payroll, management accounts, company formation and more from qualified accountants in Barking.'
-  )
-
   return (
     <>
       <PageHero

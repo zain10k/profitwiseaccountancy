@@ -6,7 +6,6 @@ import { Container } from '@/components/ui/Container'
 import { Button } from '@/components/ui/Button'
 import { allServices } from '@/data/services'
 import { site } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 import type { FAQ } from '@/data/serviceFaqs'
 import type { Benefit } from '@/data/serviceBenefits'
 
@@ -43,7 +42,6 @@ export function ServicePageTemplate({
   faqs,
   ServiceIcon,
 }: ServicePageTemplateProps) {
-  usePageMeta(title, subtitle)
   // Each service has its own image, so it identifies the current page
   const others = allServices.filter((s) => s.image !== heroImage).slice(0, 6)
 

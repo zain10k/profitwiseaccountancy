@@ -15,7 +15,7 @@ const process: ServiceProcess[] = [
     number: '02',
     title: 'Process Design',
     description:
-      'We establish efficient workflows for receipt capture, bank feeds and categorization tailored to your business.',
+      'We establish efficient workflows for receipt capture, bank feeds and categorisation tailored to your business.',
   },
   {
     number: '03',
@@ -43,7 +43,7 @@ export function Bookkeeping() {
         'Our bookkeeping service goes beyond data entry. We reconcile your bank accounts, manage VAT returns with Making Tax Digital (MTD) compliance, track expenses through digital receipt capture and provide regular financial reports that help you understand your business performance.',
         'With cloud accounting, tax filing becomes streamlined, collaboration with your accountant is effortless and you gain valuable insights through automated reporting. We handle the technical setup, train your team and provide ongoing support so you can focus on growing your business.',
       ]}
-      targetAudience="Small to medium businesses, e-commerce companies, startups and any business seeking to modernize their accounting with cloud technology."
+      targetAudience="Small to medium businesses, e-commerce companies, startups and any business seeking to modernise their accounting with cloud technology."
       includedItems={[
         'Cloud Software Setup & Training',
         'Bank Reconciliation',

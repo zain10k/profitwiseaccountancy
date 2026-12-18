@@ -27,7 +27,6 @@ import { packages } from '@/config/pricing'
 import { articles } from '@/data/articles'
 import { allFaqs } from '@/data/faqs'
 import { site, mapsLink } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const reasons = [
   {
@@ -71,11 +70,6 @@ const steps = [
 ]
 
 export function Home() {
-  usePageMeta(
-    '',
-    'ProfitWise Accountants – qualified accountants in Barking, East London. Fixed-fee accounts, tax returns, bookkeeping, VAT and payroll for limited companies, sole traders and landlords.'
-  )
-
   return (
     <>
       <HeroModern />
@@ -240,9 +234,8 @@ export function Home() {
       {/* Reviews */}
       <section className="py-20 sm:py-24">
         <Container>
-          {/* The widget brings its own "What our customers say" heading */}
-          <p className="eyebrow flex justify-center">Client reviews on Google</p>
-          <div className="mt-4">
+          <SectionHeading eyebrow="Client reviews" title="What our clients say" />
+          <div className="mt-8">
             <ReviewsWidget />
           </div>
           <div className="mx-auto mt-10 max-w-xl rounded-2xl border border-stone-200 bg-white p-6 text-center shadow-card">

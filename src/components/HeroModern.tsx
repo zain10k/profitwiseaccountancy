@@ -22,7 +22,7 @@ export function HeroModern() {
               bottom right, with its left and top edges faded into the page
               (see .hero-video-fade). */}
           <video
-            src="/hero-bars.mp4"
+            src="/hero-bars-gold.mp4"
             className="hero-video-fade absolute max-w-none h-[100vh] w-[177.78vh] bottom-[-22vh] right-[calc(2vw-52vh)] min-[1800px]:h-[130vh] min-[1800px]:w-[231.11vh] min-[1800px]:bottom-[-30vh] min-[1800px]:right-[calc(-2vw-66vh)]"
             autoPlay
             muted
@@ -82,7 +82,7 @@ export function HeroModern() {
       {!showAnimation && (
         <Container className="relative z-10 pb-14">
           <img
-            src="/title photo.webp"
+            src="/title-photo.webp"
             alt="Accounting workspace with financial reports"
             className="aspect-[16/10] w-full rounded-2xl object-cover shadow-lift"
             loading="eager"

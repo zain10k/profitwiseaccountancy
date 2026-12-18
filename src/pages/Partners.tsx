@@ -4,7 +4,6 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Button } from '@/components/ui/Button'
 import { partners, type Partner } from '@/data/partners'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const groups: { kind: Partner['kind']; title: string; intro: string }[] = [
   {
@@ -25,8 +24,6 @@ const groups: { kind: Partner['kind']; title: string; intro: string }[] = [
 ]
 
 export function Partners() {
-  usePageMeta('Software & Partners', 'The accounting software, pension providers and professional bodies ProfitWise Accountants works with.')
-
   return (
     <>
       <PageHero

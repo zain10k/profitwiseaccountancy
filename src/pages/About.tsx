@@ -5,7 +5,6 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Button } from '@/components/ui/Button'
 import { site, mapsLink } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const values = [
   {
@@ -49,11 +48,6 @@ const howWeWork = [
 ]
 
 export function About() {
-  usePageMeta(
-    'About Us',
-    `${site.name} is a qualified accountancy practice in Barking, East London, helping small businesses, sole traders and landlords.`
-  )
-
   return (
     <>
       <PageHero

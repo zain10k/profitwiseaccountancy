@@ -7,7 +7,6 @@ import { Button } from '@/components/ui/Button'
 import { articles, formatDate, getArticle, type Block } from '@/data/articles'
 import { getService } from '@/data/services'
 import { site } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 import { NotFound } from '@/pages/NotFound'
 
 function renderBlock(block: Block, i: number) {
@@ -53,8 +52,6 @@ function renderBlock(block: Block, i: number) {
 export function Article() {
   const { slug = '' } = useParams()
   const article = getArticle(slug)
-  usePageMeta(article?.title ?? 'Article not found', article?.summary)
-
   if (!article) return <NotFound />
 
   const service = article.relatedService ? getService(article.relatedService) : undefined

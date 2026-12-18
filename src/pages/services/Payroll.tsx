@@ -9,7 +9,7 @@ const process: ServiceProcess[] = [
     number: '01',
     title: 'Setup & Onboarding',
     description:
-      'We set up your payroll system, enroll employees and configure pension auto-enrolment with your chosen provider.',
+      'We set up your payroll system, enrol employees and configure pension auto-enrolment with your chosen provider.',
   },
   {
     number: '02',

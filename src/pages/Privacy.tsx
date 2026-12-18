@@ -57,7 +57,7 @@ export function Privacy() {
           Our website may use cookies and similar technologies for essential operation, analytics and improving your experience. You can manage cookie preferences in your browser settings.
         </p>
         <p>
-          When you send an enquiry, quote request or consultation request through our website, the details you enter are delivered to our inbox by our form provider, Formspree. Our contact page shows a map from Google Maps. Our home page shows reviews from our Google Business profile through Elfsight, and our home and contact pages show a Trustpilot review widget. These services may receive technical data such as your IP address when they load.
+          When you send an enquiry, quote request or consultation request through our website, the details you enter are delivered to our inbox by our form provider, Formspree. Our contact page shows a map from Google Maps. Our home and contact pages show a Trustpilot review widget. These services may receive technical data such as your IP address when they load.
         </p>
       </div>
 

@@ -59,8 +59,8 @@ export function Footer() {
             Accounts, tax, bookkeeping and payroll for small businesses, sole traders and landlords across London and
             the UK.
           </p>
-          <div className="flex items-center gap-3">
-            <img src="/ifa.png" alt="Institute of Financial Accountants" className="h-10 w-auto rounded bg-white p-1" loading="lazy" />
+          <div className="flex items-center gap-4">
+            <img src="/ifa-badge.png" alt="Member of the Institute of Financial Accountants" className="h-16 w-auto shrink-0 rounded-lg bg-white px-2.5 py-2" width={104} height={64} loading="lazy" />
             <p className="text-xs leading-snug text-slate-400">{site.credentials}</p>
           </div>
         </div>
@@ -133,7 +133,7 @@ export function Footer() {
           <p>
             &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <nav className="flex flex-wrap gap-x-5 gap-y-1" aria-label="Legal">
+          <nav className="-my-1.5 flex flex-wrap gap-x-5 [&>a]:py-1.5" aria-label="Legal">
             <Link to="/privacy" className="hover:text-white">
               Privacy policy
             </Link>
@@ -154,7 +154,7 @@ function FooterColumn({ title, children }: { title: string; children: React.Reac
   return (
     <div>
       <h2 className="mb-4 font-sans text-sm font-semibold uppercase tracking-wider text-white">{title}</h2>
-      <ul className="space-y-2.5 text-sm">{children}</ul>
+      <ul className="space-y-1 text-sm">{children}</ul>
     </div>
   )
 }
@@ -162,7 +162,7 @@ function FooterColumn({ title, children }: { title: string; children: React.Reac
 function FooterLink({ to, children }: { to: string; children: React.ReactNode }) {
   return (
     <li>
-      <Link to={to} className="hover:text-white">
+      <Link to={to} className="inline-block py-1 hover:text-white">
         {children}
       </Link>
     </li>

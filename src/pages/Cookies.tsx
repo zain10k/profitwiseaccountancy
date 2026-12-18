@@ -58,7 +58,7 @@ export function Cookies() {
       <div>
         <h2>5. Third-party cookies</h2>
         <p>
-          Some content on our site is provided by third parties (for example, Google Maps for location and Elfsight and Trustpilot for reviews). These services may set their own cookies. We do not control these cookies; their use is governed by the respective third party&apos;s privacy and cookie policy.
+          Some content on our site is provided by third parties (for example, Google Maps for location and Trustpilot for reviews). These services may set their own cookies. We do not control these cookies; their use is governed by the respective third party&apos;s privacy and cookie policy.
         </p>
       </div>
 

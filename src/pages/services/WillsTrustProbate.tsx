@@ -15,7 +15,7 @@ const process: ServiceProcess[] = [
     number: '02',
     title: 'Planning & Strategy',
     description:
-      'We develop an estate plan that protects your assets, minimizes inheritance tax and provides for your beneficiaries.',
+      'We develop an estate plan that protects your assets, minimises inheritance tax and provides for your beneficiaries.',
   },
   {
     number: '03',
@@ -40,7 +40,7 @@ export function WillsTrustProbate() {
       overviewTitle="Protect Your Legacy, Provide for Your Loved Ones"
       overviewParagraphs={[
         'Estate planning isn\'t just for the wealthy - everyone with assets, property or dependents should have a properly structured will and estate plan. Without proper planning, your assets may not go to your intended beneficiaries, your loved ones may face unnecessary tax bills and the probate process can be lengthy and costly.',
-        'Our wills, trust and probate service provides comprehensive estate planning tailored to your circumstances. We help you draft a clear will that reflects your wishes, establish trusts where beneficial for tax efficiency or asset protection and plan strategically to minimize inheritance tax using all available reliefs and exemptions.',
+        'Our wills, trust and probate service provides comprehensive estate planning tailored to your circumstances. We help you draft a clear will that reflects your wishes, establish trusts where beneficial for tax efficiency or asset protection and plan strategically to minimise inheritance tax using all available reliefs and exemptions.',
         'When it comes to probate, dealing with a loved one\'s estate can be overwhelming during an already difficult time. We handle the entire probate process professionally and sensitively: obtaining the grant of probate, collecting assets, paying debts and taxes and distributing the estate according to the will. Our expertise often speeds up the process significantly while ensuring everything is done correctly.',
       ]}
       targetAudience="Individuals wanting to protect their estates, families planning for inheritance tax, executors managing estates and anyone needing professional probate administration."

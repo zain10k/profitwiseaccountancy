@@ -10,44 +10,44 @@ export interface ClientType {
 export const clientTypes: ClientType[] = [
   {
     id: 'ltd-companies',
-    title: 'LTD Companies',
+    title: 'Limited companies',
     icon: Building2,
     description:
-      'We help LTD companies manage finances, offer strategic advice for business growth and ensure compliance with tax laws.',
+      'Year-end accounts, Corporation Tax, payroll for directors and advice on the most tax-efficient way to pay yourself.',
   },
   {
     id: 'self-employment',
-    title: 'Self Employment',
+    title: 'Sole traders',
     icon: Briefcase,
     description:
-      'Our team can assist self-employed individuals by optimizing tax efficiency, managing their financial records and offer strategic advice for growth.',
+      'Your Self Assessment return, allowable expenses and Making Tax Digital, so you pay the right tax and nothing more.',
   },
   {
     id: 'partnerships',
     title: 'Partnerships',
     icon: Users,
     description:
-      'Our services cater to jointly owned businesses by managing their tax filings, provide advice on profit distribution and compliance with tax regulations.',
+      'Partnership returns, each partner’s Self Assessment and clear advice on how to share profits.',
   },
   {
     id: 'contractors',
     title: 'Contractors',
     icon: Hammer,
     description:
-      'We aid contractors by ensuring accurate financial planning, helping manage tax obligations and producing precise cost estimations for improved profitability.',
+      'IR35 checks, limited company or umbrella advice and accounts that keep up with your contracts.',
   },
   {
     id: 'landlords',
     title: 'Landlords',
     icon: Home,
     description:
-      'Our experts can optimize tax planning and offer advice on legal compliance and property-related tax deductions to maximize rental income.',
+      'Rental income returns, allowable costs, mortgage interest relief and advice when you buy or sell property.',
   },
   {
     id: 'non-residents',
-    title: 'Non-Residents',
+    title: 'Non-residents',
     icon: Globe,
     description:
-      'We benefit non-residents by managing their tax liabilities in compliance with the tax regulations in their home country and residential location.',
+      'UK tax returns for people living abroad, including UK rental income, the Non-Resident Landlord Scheme and double taxation relief.',
   },
 ]
