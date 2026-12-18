@@ -8,7 +8,6 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { addOns, packages, type BusinessTypeId } from '@/config/pricing'
 import { faqGroups } from '@/data/faqs'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const alwaysIncluded = [
   'A named, qualified accountant',
@@ -26,10 +25,6 @@ const packageToType: Record<string, BusinessTypeId> = {
 }
 
 export function Pricing() {
-  usePageMeta(
-    'Pricing',
-    'Fixed monthly fees for accounts, tax, bookkeeping, VAT and payroll. Get an instant estimate for your business.'
-  )
   const [params] = useSearchParams()
   const initialType = packageToType[params.get('package') ?? ''] ?? 'limited-company'
   const feeFaqs = faqGroups.find((g) => g.id === 'fees')?.items ?? []

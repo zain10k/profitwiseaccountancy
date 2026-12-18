@@ -21,7 +21,7 @@ const process: ServiceProcess[] = [
     number: '03',
     title: 'Planning & Strategy',
     description:
-      'We develop a tailored tax strategy that minimizes liability while ensuring full HMRC compliance throughout the year.',
+      'We develop a tailored tax strategy that minimises liability while ensuring full HMRC compliance throughout the year.',
   },
   {
     number: '04',
@@ -36,14 +36,14 @@ export function Tax() {
     <ServicePageTemplate
       heroImage={getServiceImage('tax')}
       title="Tax Planning & Preparation"
-      subtitle="Strategic tax planning that minimizes your liability while ensuring full HMRC compliance"
+      subtitle="Strategic tax planning that minimises your liability while ensuring full HMRC compliance"
       overviewTitle="Proactive Tax Management for Your Business"
       overviewParagraphs={[
         'Tax planning isn\'t just about filling out forms at year-end - it\'s a year-round strategic process that can significantly impact your bottom line. At ProfitWise, we go far beyond simple compliance to help you structure your affairs tax-efficiently.',
-        'Our experienced tax professionals stay current with the latest HMRC regulations and tax law changes, ensuring you benefit from all available reliefs and allowances. We work proactively to minimize your tax liability through careful planning, strategic timing and optimal business structure.',
+        'Our experienced tax professionals stay current with the latest HMRC regulations and tax law changes, ensuring you benefit from all available reliefs and allowances. We work proactively to minimise your tax liability through careful planning, strategic timing and optimal business structure.',
         'Whether you\'re dealing with Corporation Tax, VAT, Capital Gains Tax or Inheritance Tax, we provide expert guidance that saves you money while keeping you fully compliant. We handle all HMRC correspondence and represent you in any investigations, giving you complete peace of mind.',
       ]}
-      targetAudience="Limited companies, sole traders, partnerships, landlords and high-net-worth individuals looking to minimize tax liability legally and efficiently."
+      targetAudience="Limited companies, sole traders, partnerships, landlords and high-net-worth individuals looking to minimise tax liability legally and efficiently."
       includedItems={[
         'Corporation Tax Returns',
         'Corporation Tax Advisory',
@@ -51,7 +51,7 @@ export function Tax() {
         'Capital Gains Tax Advice',
         'Inheritance Tax Planning',
         'HMRC Investigation Support',
-        'Tax Relief & Allowance Optimization',
+        'Tax Relief & Allowance Optimisation',
         'Year-Round Tax Strategy',
       ]}
       benefits={serviceBenefits.tax}

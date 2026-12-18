@@ -119,7 +119,7 @@ export function Header() {
       <header className="sticky top-0 z-50 border-b border-white/5 bg-ink/95 backdrop-blur supports-[backdrop-filter]:bg-ink/90">
         <Container className="flex h-[72px] items-center justify-between gap-6">
           <Link to="/" className="shrink-0" aria-label={`${site.name} home`}>
-            <img src="/Logo.svg" alt={site.name} className="h-11 w-auto sm:h-12" width={176} height={56} />
+            <img src="/Logo-header.svg" alt={site.name} className="h-11 w-auto sm:h-12" width={176} height={56} />
           </Link>
 
           {/* Desktop navigation */}

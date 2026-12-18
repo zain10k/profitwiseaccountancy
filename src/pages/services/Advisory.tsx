@@ -15,7 +15,7 @@ const process: ServiceProcess[] = [
     number: '02',
     title: 'Strategic Planning',
     description:
-      'We develop tailored strategies and financial plans aligned with your objectives, whether growth, exit or optimization.',
+      'We develop tailored strategies and financial plans aligned with your objectives, whether growth, exit or optimisation.',
   },
   {
     number: '03',

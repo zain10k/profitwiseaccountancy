@@ -31,7 +31,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
   tax: [
     {
       icon: TrendingDown,
-      title: 'Minimize Tax Liability',
+      title: 'Minimise Tax Liability',
       description:
         'We employ strategic tax planning to legally reduce your tax burden, ensuring you keep more of your hard-earned money.',
     },
@@ -45,7 +45,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: Target,
       title: 'Strategic Planning',
       description:
-        'Proactive tax strategies throughout the year, not just at year-end, optimizing your financial structure.',
+        'Proactive tax strategies throughout the year, not just at year-end, optimising your financial structure.',
     },
     {
       icon: HeartHandshake,
@@ -91,13 +91,13 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: AlertCircle,
       title: 'Penalty Mitigation',
       description:
-        'We work to minimize or eliminate penalties through proper disclosure and cooperation strategies.',
+        'We work to minimise or eliminate penalties through proper disclosure and cooperation strategies.',
     },
     {
       icon: FileCheck,
       title: 'Documentation Management',
       description:
-        'Organized and comprehensive documentation presentation to expedite the investigation process.',
+        'Organised and comprehensive documentation presentation to expedite the investigation process.',
     },
     {
       icon: HeartHandshake,
@@ -155,7 +155,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: PiggyBank,
       title: 'Improve Profitability',
       description:
-        'Identify cost savings, optimize pricing and improve margins through detailed financial analysis.',
+        'Identify cost savings, optimise pricing and improve margins through detailed financial analysis.',
     },
   ],
   advisory: [
@@ -179,9 +179,9 @@ export const serviceBenefits: Record<string, Benefit[]> = {
     },
     {
       icon: PiggyBank,
-      title: 'Maximize Value',
+      title: 'Maximise Value',
       description:
-        'Optimize your business structure and operations to build and preserve wealth.',
+        'Optimise your business structure and operations to build and preserve wealth.',
     },
   ],
   formation: [
@@ -213,9 +213,9 @@ export const serviceBenefits: Record<string, Benefit[]> = {
   'self-assessment': [
     {
       icon: TrendingDown,
-      title: 'Maximize Deductions',
+      title: 'Maximise Deductions',
       description:
-        'Claim all allowable expenses and reliefs to minimize your tax bill legally.',
+        'Claim all allowable expenses and reliefs to minimise your tax bill legally.',
     },
     {
       icon: Clock,
@@ -247,7 +247,7 @@ export const serviceBenefits: Record<string, Benefit[]> = {
       icon: TrendingDown,
       title: 'Tax Efficiency',
       description:
-        'Minimize inheritance tax through strategic planning, trusts and legitimate tax reliefs.',
+        'Minimise inheritance tax through strategic planning, trusts and legitimate tax reliefs.',
     },
     {
       icon: Scale,

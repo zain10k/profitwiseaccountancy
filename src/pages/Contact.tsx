@@ -11,13 +11,8 @@ import { cn } from '@/utils/cn'
 import { site, mapsEmbed, mapsLink } from '@/config/site'
 import { faqGroups } from '@/data/faqs'
 import { useOfficeOpen } from '@/hooks/useOfficeOpen'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 export function Contact() {
-  usePageMeta(
-    'Contact Us',
-    `Contact ${site.name} in Barking. Call ${site.phone}, email us or book a free consultation by video, phone or at our office.`
-  )
   const [params] = useSearchParams()
   const initialType = params.get('type') === 'consultation' ? 'consultation' : 'message'
   const open = useOfficeOpen()

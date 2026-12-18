@@ -4,11 +4,8 @@ import { Container } from '@/components/ui/Container'
 import { Button } from '@/components/ui/Button'
 import { faqGroups } from '@/data/faqs'
 import { site } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 export function Faq() {
-  usePageMeta('FAQs', 'Answers to common questions about our services, fees, switching accountant and getting in touch.')
-
   return (
     <>
       <PageHero

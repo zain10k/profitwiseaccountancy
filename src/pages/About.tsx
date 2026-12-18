@@ -5,7 +5,6 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Button } from '@/components/ui/Button'
 import { site, mapsLink } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const values = [
   {
@@ -49,11 +48,6 @@ const howWeWork = [
 ]
 
 export function About() {
-  usePageMeta(
-    'About Us',
-    `${site.name} is a qualified accountancy practice in Barking, East London, helping small businesses, sole traders and landlords.`
-  )
-
   return (
     <>
       <PageHero
@@ -87,7 +81,7 @@ export function About() {
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
             <div className="card flex gap-5 p-6">
-              <img src="/ifa.png" alt="Institute of Financial Accountants" className="h-16 w-16 shrink-0 object-contain" loading="lazy" />
+              <img src="/logos/ifa.webp" width={173} height={96} alt="Institute of Financial Accountants" className="h-16 w-16 shrink-0 object-contain" loading="lazy" />
               <div>
                 <h3 className="text-lg font-semibold">Professionally qualified</h3>
                 <p className="mt-1 leading-relaxed text-slate-600">

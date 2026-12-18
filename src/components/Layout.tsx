@@ -2,12 +2,14 @@ import type { ReactNode } from 'react'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { CookieBanner } from '@/components/CookieBanner'
+import { usePageMeta } from '@/hooks/usePageMeta'
 
 interface LayoutProps {
   children: ReactNode
 }
 
 export function Layout({ children }: LayoutProps) {
+  usePageMeta()
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <a
