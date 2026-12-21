@@ -1,12 +1,26 @@
 import { useEffect } from 'react'
-import { site } from '@/config/site'
+import { useLocation } from 'react-router-dom'
+import { SITE_URL, fullTitle, metaFor } from '@/config/pageMeta'
 
-/** Sets the browser tab title and meta description for the current page. */
-export function usePageMeta(title: string, description?: string) {
+function setMeta(selector: string, attr: string, value: string) {
+  document.querySelector(selector)?.setAttribute(attr, value)
+}
+
+/**
+ * Sets the tab title, description and share tags for the current page from
+ * src/config/pageMeta.ts. Called once, in Layout.
+ */
+export function usePageMeta() {
+  const { pathname } = useLocation()
   useEffect(() => {
-    document.title = title ? `${title} | ${site.name}` : `${site.name} | Accountants in Barking, East London`
-    if (description) {
-      document.querySelector('meta[name="description"]')?.setAttribute('content', description)
-    }
-  }, [title, description])
+    const meta = metaFor(pathname)
+    const title = fullTitle(meta)
+    const url = `${SITE_URL}${pathname === '/' ? '/' : pathname.replace(/\/+$/, '')}`
+    document.title = title
+    setMeta('meta[name="description"]', 'content', meta.description)
+    setMeta('meta[property="og:title"]', 'content', title)
+    setMeta('meta[property="og:description"]', 'content', meta.description)
+    setMeta('meta[property="og:url"]', 'content', url)
+    setMeta('link[rel="canonical"]', 'href', url)
+  }, [pathname])
 }

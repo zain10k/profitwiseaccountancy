@@ -8,8 +8,8 @@ import { site } from '@/config/site'
 const promises = ['Free initial consultation', 'Fixed fees agreed up front', 'Xero, QuickBooks and Sage']
 
 export function HeroModern() {
-  // Laptops and larger screens get the rising-bars animation; phones and
-  // tablets get the static photo, since the animation isn't tuned for them.
+  // Laptops and larger screens get the rising-bars animation. Phones and
+  // tablets get the text alone, since the animation isn't tuned for them.
   const showAnimation = useMediaQuery('(min-width: 1024px)')
   const open = useOfficeOpen()
 
@@ -78,18 +78,6 @@ export function HeroModern() {
           </a>
         </div>
       </Container>
-
-      {!showAnimation && (
-        <Container className="relative z-10 pb-14">
-          <img
-            src="/title photo.webp"
-            alt="Accounting workspace with financial reports"
-            className="aspect-[16/10] w-full rounded-2xl object-cover shadow-lift"
-            loading="eager"
-            {...{ fetchpriority: 'high' }}
-          />
-        </Container>
-      )}
     </section>
   )
 }

@@ -17,7 +17,6 @@ import {
   type PayBasis,
   type TaxCode,
 } from '@/lib/tax'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 function parseAmount(value: string) {
   const n = Number(value.replace(/[£,\s]/g, ''))
@@ -293,11 +292,6 @@ const companyDeadlines = [
 ]
 
 export function Tools() {
-  usePageMeta(
-    'Free Tax Calculators & Deadlines',
-    `Free VAT and take-home pay calculators for ${TAX_YEAR}, plus the upcoming UK tax deadlines for Self Assessment, payroll and Making Tax Digital.`
-  )
-
   return (
     <>
       <PageHero

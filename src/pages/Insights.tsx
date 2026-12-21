@@ -4,10 +4,8 @@ import { ArticleCard } from '@/components/Cards'
 import { Container } from '@/components/ui/Container'
 import { cn } from '@/utils/cn'
 import { articles } from '@/data/articles'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 export function Insights() {
-  usePageMeta('Insights', 'Plain-English guides to UK tax, Making Tax Digital and running a small business.')
   const categories = ['All', ...Array.from(new Set(articles.map((a) => a.category)))]
   const [active, setActive] = useState('All')
   const shown = active === 'All' ? articles : articles.filter((a) => a.category === active)

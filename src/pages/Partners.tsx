@@ -4,7 +4,6 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Button } from '@/components/ui/Button'
 import { partners, type Partner } from '@/data/partners'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const groups: { kind: Partner['kind']; title: string; intro: string }[] = [
   {
@@ -25,8 +24,6 @@ const groups: { kind: Partner['kind']; title: string; intro: string }[] = [
 ]
 
 export function Partners() {
-  usePageMeta('Software & Partners', 'The accounting software, pension providers and professional bodies ProfitWise Accountants works with.')
-
   return (
     <>
       <PageHero
@@ -52,7 +49,7 @@ export function Partners() {
                     className="card group flex flex-col p-6 hover:border-gold/50 hover:shadow-lift"
                   >
                     <div className="flex h-16 items-center">
-                      <img src={p.logo} alt={`${p.name} logo`} className="max-h-12 max-w-[160px] object-contain" loading="lazy" />
+                      <img src={p.logo} width={p.logoWidth} height={p.logoHeight} alt={`${p.name} logo`} className="h-auto max-h-12 w-auto max-w-[160px] object-contain" loading="lazy" />
                     </div>
                     <h3 className="mt-4 flex items-center gap-2 text-lg font-semibold group-hover:text-gold-600">
                       {p.name}

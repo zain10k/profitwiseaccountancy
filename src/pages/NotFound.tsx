@@ -3,7 +3,6 @@ import { ArrowRight } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { Button } from '@/components/ui/Button'
 import { site } from '@/config/site'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 const popular = [
   { to: '/services', label: 'Our services' },
@@ -13,7 +12,6 @@ const popular = [
 ]
 
 export function NotFound() {
-  usePageMeta('Page not found')
   return (
     <section className="py-24 sm:py-32">
       <Container className="max-w-2xl text-center">

@@ -16,6 +16,8 @@ export function LogoStrip() {
               <li key={`${p.name}-${i}`} aria-hidden={i >= partners.length}>
                 <img
                   src={p.logo}
+                  width={p.logoWidth}
+                  height={p.logoHeight}
                   alt={i < partners.length ? p.name : ''}
                   className="h-9 w-auto max-w-[130px] object-contain opacity-80 grayscale transition hover:opacity-100 hover:grayscale-0"
                   loading="lazy"

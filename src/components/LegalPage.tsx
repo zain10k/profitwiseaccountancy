@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react'
 import { PageHero } from '@/components/PageHero'
 import { Container } from '@/components/ui/Container'
-import { usePageMeta } from '@/hooks/usePageMeta'
 
 interface LegalPageProps {
   title: string
@@ -11,7 +10,6 @@ interface LegalPageProps {
 }
 
 export function LegalPage({ title, subtitle, updated, children }: LegalPageProps) {
-  usePageMeta(title, subtitle)
   return (
     <>
       <PageHero breadcrumbs={[{ label: title }]} title={title} subtitle={subtitle} />

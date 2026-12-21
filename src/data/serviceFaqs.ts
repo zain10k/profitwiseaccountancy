@@ -16,14 +16,14 @@ export const serviceFaqs: Record<string, FAQ[]> = {
         'Yes, we provide comprehensive support during HMRC investigations. Our experienced team will handle all correspondence, prepare necessary documentation and represent you throughout the process to achieve the best possible outcome.',
     },
     {
-      question: 'How can you help me minimize my tax liability?',
+      question: 'How can you help me minimise my tax liability?',
       answer:
-        'We employ strategic tax planning throughout the year, not just at year-end. This includes optimizing salary/dividend mix, utilizing tax reliefs and allowances, timing income and expenses strategically and structuring your business operations tax-efficiently.',
+        'We employ strategic tax planning throughout the year, not just at year-end. This includes optimising salary/dividend mix, utilising tax reliefs and allowances, timing income and expenses strategically and structuring your business operations tax-efficiently.',
     },
     {
       question: 'What is the difference between tax planning and tax preparation?',
       answer:
-        'Tax preparation involves completing and filing your tax returns based on transactions that have already occurred. Tax planning is proactive - we work with you throughout the year to structure transactions and make decisions that minimize your future tax liability legally.',
+        'Tax preparation involves completing and filing your tax returns based on transactions that have already occurred. Tax planning is proactive - we work with you throughout the year to structure transactions and make decisions that minimise your future tax liability legally.',
     },
     {
       question: 'Do you handle personal tax as well as business tax?',
@@ -62,17 +62,17 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'What triggers an HMRC VAT investigation?',
       answer:
-        'VAT investigations can be random or triggered by factors such as: late returns, errors in previous submissions, industry benchmarking discrepancies or specific risk indicators. We help you minimize risk through accurate and timely VAT compliance.',
+        'VAT investigations can be random or triggered by factors such as: late returns, errors in previous submissions, industry benchmarking discrepancies or specific risk indicators. We help you minimise risk through accurate and timely VAT compliance.',
     },
     {
       question: 'How long does a VAT investigation typically last?',
       answer:
-        'A routine VAT inspection might take a few weeks, while more complex investigations can last several months. We work to expedite the process by providing HMRC with complete and organized documentation promptly.',
+        'A routine VAT inspection might take a few weeks, while more complex investigations can last several months. We work to expedite the process by providing HMRC with complete and organised documentation promptly.',
     },
     {
       question: 'What happens if errors are found during the investigation?',
       answer:
-        'If errors are discovered, HMRC may assess additional VAT due plus interest and potentially penalties. We work to minimize penalties by demonstrating reasonable care, correcting errors promptly and negotiating with HMRC on your behalf.',
+        'If errors are discovered, HMRC may assess additional VAT due plus interest and potentially penalties. We work to minimise penalties by demonstrating reasonable care, correcting errors promptly and negotiating with HMRC on your behalf.',
     },
     {
       question: 'Can penalties be reduced or waived?',
@@ -121,7 +121,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'How quickly can I get my management accounts?',
       answer:
-        'With cloud accounting and organized bookkeeping, we typically deliver management accounts within 5-10 working days of month-end. Faster turnaround is possible if needed for board meetings or investor presentations.',
+        'With cloud accounting and organised bookkeeping, we typically deliver management accounts within 5-10 working days of month-end. Faster turnaround is possible if needed for board meetings or investor presentations.',
     },
     {
       question: 'What should I look for in my management accounts?',
@@ -180,7 +180,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Should I operate as a sole trader or limited company?',
       answer:
-        'This depends on your circumstances. Limited companies often provide tax efficiency and limited liability protection, but have more admin requirements. We analyze your situation and recommend the most beneficial structure for your specific case.',
+        'This depends on your circumstances. Limited companies often provide tax efficiency and limited liability protection, but have more admin requirements. We analyse your situation and recommend the most beneficial structure for your specific case.',
     },
     {
       question: 'What ongoing Companies House requirements are there?',
@@ -197,7 +197,7 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'When is the deadline for Self Assessment tax returns?',
       answer:
-        'Paper returns must be filed by 31st October following the end of the tax year (5th April). Online returns have until 31st January. Tax payment is also due by 31st January, with a potential payment on account. We file online to maximize your time.',
+        'Paper returns must be filed by 31st October following the end of the tax year (5th April). Online returns have until 31st January. Tax payment is also due by 31st January, with a potential payment on account. We file online to maximise your time.',
     },
     {
       question: 'Who needs to complete a Self Assessment?',
@@ -224,12 +224,12 @@ export const serviceFaqs: Record<string, FAQ[]> = {
     {
       question: 'Why do I need a will if I have a simple estate?',
       answer:
-        'Without a will, your estate is distributed according to intestacy rules, which may not reflect your wishes. A will ensures your assets go to your chosen beneficiaries, can minimize inheritance tax and appoints guardians for young children. Everyone should have one.',
+        'Without a will, your estate is distributed according to intestacy rules, which may not reflect your wishes. A will ensures your assets go to your chosen beneficiaries, can minimise inheritance tax and appoints guardians for young children. Everyone should have one.',
     },
     {
       question: 'What is a trust and when should I consider one?',
       answer:
-        'A trust is a legal arrangement where assets are held by trustees for beneficiaries. Trusts can: protect assets, minimize inheritance tax, provide for vulnerable family members or control when beneficiaries receive inheritance. We advise when trusts are beneficial.',
+        'A trust is a legal arrangement where assets are held by trustees for beneficiaries. Trusts can: protect assets, minimise inheritance tax, provide for vulnerable family members or control when beneficiaries receive inheritance. We advise when trusts are beneficial.',
     },
     {
       question: 'How long does the probate process take?',
