@@ -1,5 +1,5 @@
 import { useSearchParams } from 'react-router-dom'
-import { Clock, Linkedin, Mail, MapPin, Navigation, Phone } from 'lucide-react'
+import { Clock, Instagram, Linkedin, Mail, MapPin, Navigation, Phone } from 'lucide-react'
 import { PageHero } from '@/components/PageHero'
 import { ContactForm } from '@/components/ContactForm'
 import { FaqList } from '@/components/FaqList'
@@ -95,6 +95,9 @@ export function Contact() {
             </div>
             <Button href={site.linkedin} target="_blank" rel="noopener noreferrer" variant="outline" className="w-full">
               <Linkedin className="h-4 w-4" /> Follow us on LinkedIn
+            </Button>
+            <Button href={site.instagram} target="_blank" rel="noopener noreferrer" variant="outline" className="w-full">
+              <Instagram className="h-4 w-4" /> Follow us on Instagram
             </Button>
             <div className="rounded-2xl border border-stone-200 bg-white p-5">
               <p className="text-sm font-medium text-ink">Already a client? Review us on Trustpilot</p>

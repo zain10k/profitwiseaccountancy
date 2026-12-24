@@ -10,6 +10,7 @@ export const site = {
   phoneHref: 'tel:+442085071303',
   email: 'info@profitwiseaccountants.com',
   linkedin: 'https://www.linkedin.com/company/profitwiseaccountants/',
+  instagram: 'https://www.instagram.com/profitwiseaccountants/',
   address: {
     line1: 'Unit 6A, Firtree House',
     line2: '4 Creek Road',

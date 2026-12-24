@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { ArrowRight, Clock, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowRight, Clock, Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { Button } from '@/components/ui/Button'
 import { site, mapsLink } from '@/config/site'
@@ -122,6 +122,12 @@ export function Footer() {
               <Linkedin className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
               <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-white">
                 Follow us on LinkedIn
+              </a>
+            </li>
+            <li className="flex gap-3">
+              <Instagram className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden />
+              <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                Follow us on Instagram
               </a>
             </li>
           </ul>
